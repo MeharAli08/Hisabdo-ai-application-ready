@@ -1,0 +1,184 @@
+[
+  {
+    "input": {
+      "description": "Uber ride to university",
+      "amount": 800,
+      "currency": "PKR",
+      "date": "2026-08-10",
+      "user_id": "user_101",
+      "payment_method": "wallet"
+    },
+    "success": true,
+    "prediction": {
+      "category": "Transport",
+      "confidence": 0.31,
+      "engine_used": "ml_model",
+      "currency": "PKR",
+      "amount": 800.0,
+      "low_confidence_warning": false
+    }
+  },
+  {
+    "input": {
+      "description": "Bought groceries from supermarket",
+      "amount": 3500,
+      "currency": "PKR",
+      "date": "2026-08-09",
+      "user_id": "user_101",
+      "payment_method": "card"
+    },
+    "success": true,
+    "prediction": {
+      "category": "Food & Groceries",
+      "confidence": 0.27,
+      "engine_used": "ml_model",
+      "currency": "PKR",
+      "amount": 3500.0,
+      "low_confidence_warning": true,
+      "fallback_suggestion": {
+        "category": "Food & Groceries",
+        "reasoning": "Matched by keyword heuristic (offline fallback).",
+        "engine_used": "keyword_fallback"
+      }
+    }
+  },
+  {
+    "input": {
+      "description": "Netflix monthly subscription",
+      "amount": 1200,
+      "currency": "PKR",
+      "user_id": "user_102"
+    },
+    "success": true,
+    "prediction": {
+      "category": "Entertainment",
+      "confidence": 0.26,
+      "engine_used": "ml_model",
+      "currency": "PKR",
+      "amount": 1200.0,
+      "low_confidence_warning": true,
+      "fallback_suggestion": {
+        "category": "Entertainment",
+        "reasoning": "Matched by keyword heuristic (offline fallback).",
+        "engine_used": "keyword_fallback"
+      }
+    }
+  },
+  {
+    "input": {
+      "description": "Doctor consultation fee",
+      "amount": 2000,
+      "currency": "PKR",
+      "date": "2026-08-08",
+      "user_id": "user_103",
+      "payment_method": "cash"
+    },
+    "success": true,
+    "prediction": {
+      "category": "Health & Medical",
+      "confidence": 0.31,
+      "engine_used": "ml_model",
+      "currency": "PKR",
+      "amount": 2000.0,
+      "low_confidence_warning": false
+    }
+  },
+  {
+    "input": {
+      "description": "paid someone",
+      "amount": 500,
+      "currency": "PKR",
+      "user_id": "user_104"
+    },
+    "success": true,
+    "prediction": {
+      "category": "Food & Groceries",
+      "confidence": 0.15,
+      "engine_used": "ml_model",
+      "currency": "PKR",
+      "amount": 500.0,
+      "low_confidence_warning": true,
+      "fallback_suggestion": {
+        "category": "Uncategorized",
+        "reasoning": "No confident match found; needs manual review.",
+        "engine_used": "keyword_fallback"
+      }
+    }
+  },
+  {
+    "input": {
+      "description": "",
+      "amount": 400,
+      "currency": "PKR",
+      "user_id": "user_105"
+    },
+    "success": false,
+    "errors": [
+      {
+        "field": "description",
+        "message": "Value error, description cannot be empty"
+      }
+    ]
+  },
+  {
+    "input": {
+      "description": "Bought a new laptop",
+      "amount": -1500,
+      "currency": "PKR",
+      "user_id": "user_106"
+    },
+    "success": false,
+    "errors": [
+      {
+        "field": "amount",
+        "message": "Value error, amount must be greater than 0"
+      }
+    ]
+  },
+  {
+    "input": {
+      "description": "Cash withdrawal from ATM",
+      "amount": 5000,
+      "currency": "JPY",
+      "user_id": "user_107"
+    },
+    "success": false,
+    "errors": [
+      {
+        "field": "currency",
+        "message": "Value error, currency must be one of ['AED', 'EUR', 'GBP', 'PKR', 'USD']"
+      }
+    ]
+  },
+  {
+    "input": {
+      "description": "Bike repair at mechanic",
+      "amount": "twelve hundred",
+      "currency": "PKR",
+      "user_id": "user_108"
+    },
+    "success": false,
+    "errors": [
+      {
+        "field": "amount",
+        "message": "Input should be a valid number, unable to parse string as a number"
+      }
+    ]
+  },
+  {
+    "input": {
+      "description": "Tuition fee for semester",
+      "amount": 45000,
+      "user_id": "user_109"
+    },
+    "success": true,
+    "prediction": {
+      "category": "Education",
+      "confidence": 0.33,
+      "engine_used": "ml_model",
+      "currency": "PKR",
+      "amount": 45000.0,
+      "low_confidence_warning": false
+    }
+  }
+]

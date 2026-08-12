@@ -1,0 +1,67 @@
+[
+  {
+    "description": "Uber ride to university",
+    "amount": 800,
+    "currency": "PKR",
+    "date": "2026-08-10",
+    "user_id": "user_101",
+    "payment_method": "wallet"
+  },
+  {
+    "description": "Bought groceries from supermarket",
+    "amount": 3500,
+    "currency": "PKR",
+    "date": "2026-08-09",
+    "user_id": "user_101",
+    "payment_method": "card"
+  },
+  {
+    "description": "Netflix monthly subscription",
+    "amount": 1200,
+    "currency": "PKR",
+    "user_id": "user_102"
+  },
+  {
+    "description": "Doctor consultation fee",
+    "amount": 2000,
+    "currency": "PKR",
+    "date": "2026-08-08",
+    "user_id": "user_103",
+    "payment_method": "cash"
+  },
+  {
+    "description": "paid someone",
+    "amount": 500,
+    "currency": "PKR",
+    "user_id": "user_104"
+  },
+  {
+    "description": "",
+    "amount": 400,
+    "currency": "PKR",
+    "user_id": "user_105"
+  },
+  {
+    "description": "Bought a new laptop",
+    "amount": -1500,
+    "currency": "PKR",
+    "user_id": "user_106"
+  },
+  {
+    "description": "Cash withdrawal from ATM",
+    "amount": 5000,
+    "currency": "JPY",
+    "user_id": "user_107"
+  },
+  {
+    "description": "Bike repair at mechanic",
+    "amount": "twelve hundred",
+    "currency": "PKR",
+    "user_id": "user_108"
+  },
+  {
+    "description": "Tuition fee for semester",
+    "amount": 45000,
+    "user_id": "user_109"
+  }
+]
